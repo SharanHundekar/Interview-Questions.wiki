@@ -13,3 +13,9 @@
 * Cluster module
 * apply() & call() - exaple
 * ES 6 Features
+* Object cloning
+* Destructuring
+* shallow copy and deep copy in javascript.
+* V8 responsibilities
+
+* Execute 2n line first
