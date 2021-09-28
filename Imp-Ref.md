@@ -1,5 +1,14 @@
 * Shallow & Deep Copy : 
   https://www.freecodecamp.org/news/copying-stuff-in-javascript-how-to-differentiate-between-deep-and-shallow-copies-b6d8c1ef09cd/
+
 * Prototype Chianing : 
   https://dzone.com/articles/prototype-amp-prototype-chaining-with-object-orien
-* 
+
+* How Node.js internally uses multi threads
+  https://betterprogramming.pub/is-node-js-really-single-threaded-7ea59bcc8d64
+
+* this & apply(), bind(), call()
+  https://www.taniarascia.com/this-bind-call-apply-javascript/
+
+* Single thread vs child process vs worker threads vs cluster in nodejs
+  https://alvinlal.netlify.app/blog/single-thread-vs-child-process-vs-worker-threads-vs-cluster-in-nodejs
