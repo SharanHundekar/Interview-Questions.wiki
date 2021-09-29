@@ -15,3 +15,6 @@
 
 * AWS s3 in Node.js
   https://medium.com/codebase/using-aws-s3-buckets-in-a-nodejs-app-74da2fc547a6
+
+* MYSQL vs MongoDb
+  https://www.simplilearn.com/tutorials/mongodb-tutorial/mongodb-vs-mysql
