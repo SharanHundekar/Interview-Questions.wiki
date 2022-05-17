@@ -18,3 +18,6 @@
 
 * MYSQL vs MongoDb
   https://www.simplilearn.com/tutorials/mongodb-tutorial/mongodb-vs-mysql
+
+* setImmediate & process.nextTick()
+  https://jinoantony.com/blog/setimmediate-vs-process-nexttick-in-nodejs
