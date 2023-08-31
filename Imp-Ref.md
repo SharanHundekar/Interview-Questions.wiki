@@ -13,6 +13,9 @@
 * Single thread vs child process vs worker threads vs cluster in nodejs
   https://alvinlal.netlify.app/blog/single-thread-vs-child-process-vs-worker-threads-vs-cluster-in-nodejs
 
+* Horizontal vs Vertical Scaling
+https://www.nops.io/blog/horizontal-vs-vertical-scaling/#:~:text=The%20primary%20difference%20between%20horizontal,.)%20to%20an%20existing%20machine.
+
 * AWS s3 in Node.js
   https://medium.com/codebase/using-aws-s3-buckets-in-a-nodejs-app-74da2fc547a6
 
